@@ -1,0 +1,62 @@
+.performing-container {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-sm);
+    height: 100%;
+    border-top: 4px solid var(--success-color);
+    /* Green accent */
+    display: flex;
+    flex-direction: column;
+}
+
+.performing-header-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Reuse plan card styles from planner.css if loaded, 
+   but safer to define or import common styles. 
+   For now, I'll duplicate the basic item styles or rely on App.css?
+   Actually, since they are separate files, I need to define them here too 
+   OR use global utility classes. 
+   I'll definitions similar to planner.css but tailored.
+*/
+
+.performing-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.performing-card {
+    background-color: var(--background-color);
+    border-radius: var(--border-radius-sm);
+    padding: var(--spacing-md);
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-speed);
+}
+
+.performing-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+    border-color: var(--success-color);
+}
+
+.performing-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--success-color);
+    margin-bottom: var(--spacing-sm);
+    display: block;
+}
+
+.performing-details p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
